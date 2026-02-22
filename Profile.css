@@ -1,0 +1,55 @@
+.profile-page {
+  padding: 30px;
+}
+
+.profile-card {
+  background: white;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.profile-card label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.profile-card input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.save-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: linear-gradient(45deg,#3b82f6,#10b981);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.badges {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.badge {
+  padding: 20px;
+  background: #f3f4f6;
+  border-radius: 12px;
+  text-align: center;
+  opacity: 0.5;
+}
+
+.badge.active {
+  opacity: 1;
+  background: #d1fae5;
+}

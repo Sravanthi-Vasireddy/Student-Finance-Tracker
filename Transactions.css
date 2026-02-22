@@ -1,0 +1,44 @@
+.transactions-page {
+  padding: 40px;
+  background: #f8fafc;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.add-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.transaction-table {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.05);
+  margin-top: 20px;
+}
+
+.transaction-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transaction-table th,
+.transaction-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.income {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.expense {
+  color: #dc2626;
+  font-weight: 600;
+}
